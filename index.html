@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="description" content="Leandro Tattoo — tatuagens com personalidade em Jaú, SP. Conheça o trabalho e agende pelo WhatsApp.">
+  <title>Leandro Tattoo | Jaú - SP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080808;--panel:#11100e;--text:#f2eee9;--muted:#aaa39a;--red:#a52828;--gold:#e2ad16;--line:#332d20}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:absolute;top:0;left:0;right:0;z-index:5;border-bottom:1px solid #ffffff18;background:#09090acc;backdrop-filter:blur(10px)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-family:Cinzel,serif;font-weight:800;letter-spacing:2px;font-size:19px}
+    .brand span{color:#c13b36}
+    nav{display:flex;gap:28px;color:#d5d0cc;font-size:13px;font-weight:600}
+    nav a:hover{color:var(--gold)}
+    .hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 50%,#46181755,transparent 43%),linear-gradient(115deg,#09090a 15%,#151011 65%,#09090a)}
+    .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#09090a 0%,#09090aee 43%,#09090a66 100%),repeating-linear-gradient(135deg,transparent 0 28px,#ffffff05 29px 30px);pointer-events:none}
+    .hero-art{position:absolute;right:5%;top:15%;height:78%;width:39%;opacity:.28;filter:grayscale(1) contrast(1.2);background:url("assets/tattoo-antebraco.jpg") center 35%/cover no-repeat;mask-image:linear-gradient(to left,black,transparent 95%);-webkit-mask-image:linear-gradient(to left,black,transparent 95%)}
+    .hero-content{position:relative;z-index:1;max-width:690px;padding:145px 0 90px}
+    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:4px;font-size:11px;font-weight:800}
+    h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.12}
+    h1{font-size:clamp(48px,8vw,88px);margin:18px 0 22px;letter-spacing:1px}
+    h1 em{font-style:normal;color:var(--gold);text-shadow:0 3px 24px #e2ad1630}
+    .hero p{color:#c2bbb7;max-width:540px;font-size:16px}
+    .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border:1px solid #8d2926;font-weight:800;font-size:12px;letter-spacing:1px;text-transform:uppercase;transition:.2s}
+    .btn.primary{background:#b58a12;border-color:#e2ad16;color:#090909}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.15)}
+    .section{padding:92px 0}
+    .section-head{max-width:620px;margin-bottom:34px}
+    .section-head h2{font-size:clamp(30px,5vw,48px);margin:10px 0 12px}
+    .section-head p{color:var(--muted);margin:0}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .shot{position:relative;overflow:hidden;background:#171719;border:1px solid var(--line);min-height:360px}
+    .shot img{width:100%;height:520px;display:block;object-fit:cover;transition:transform .5s;filter:contrast(1.04) saturate(.82)}
+    .shot:hover img{transform:scale(1.035)}
+    .shot-label{position:absolute;left:18px;bottom:18px;padding:9px 13px;background:#09090ad9;border-left:3px solid var(--gold);font-size:11px;letter-spacing:2px;text-transform:uppercase}
+    .about{background:linear-gradient(135deg,#17130b,#0b0b0c 65%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about h2{font-size:clamp(32px,5vw,48px);margin:12px 0 18px}
+    .about p{color:#bcb5b1}
+    .mark{min-height:390px;background:linear-gradient(0deg,#08080866,#08080822),url("assets/caveira-militar.png") center 38%/contain no-repeat;border:1px solid #ffffff18;filter:drop-shadow(0 12px 35px #000);}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .contact-card{background:var(--panel);border:1px solid var(--line);padding:24px}
+    .contact-card small{display:block;color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-size:10px;font-weight:800;margin-bottom:8px}
+    .contact-card strong{font-size:16px;overflow-wrap:anywhere}
+    .contact-card p{color:var(--muted);margin:7px 0 0;font-size:13px}
+    .contact-cta{margin-top:25px;display:flex;gap:12px;flex-wrap:wrap}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:#817b78;font-size:12px}
+    .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .float{position:fixed;right:20px;bottom:20px;z-index:8;background:#168b4b;color:#fff;padding:13px 17px;font-weight:800;font-size:12px;box-shadow:0 8px 30px #0009;border:1px solid #ffffff30}
+
+    .payment-strip{background:linear-gradient(90deg,#211a08,#12100b 55%,#241b08);border-top:1px solid #8c6b16;border-bottom:1px solid #8c6b16;padding:20px 0}
+    .payment-inner{display:flex;align-items:center;justify-content:center;gap:16px;text-align:center;flex-wrap:wrap}
+    .payment-inner strong{font-family:Cinzel,serif;color:var(--gold);font-size:clamp(20px,3vw,29px);letter-spacing:1px}
+    .payment-inner span{color:#eee6d4;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+    .care{background:#0d0d0e;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .care-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .care-card{background:linear-gradient(145deg,#171512,#101011);border:1px solid #3a3020;padding:26px}
+    .care-card h3{font-size:25px;color:var(--gold);margin:0 0 15px}
+    .care-card ul{margin:0;padding:0;list-style:none;color:#c5beb5;counter-reset:care}
+    .care-card li{position:relative;padding:12px 8px 12px 48px;border-top:1px solid #3a3020;min-height:48px}
+    .care-card li:before{counter-increment:care;content:counter(care);position:absolute;left:3px;top:10px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#090909;font-weight:900}
+    .care-card li strong{color:var(--gold)}
+    .care-note{color:#aaa39a;font-size:12px;margin-top:18px;line-height:1.7}
+    .care-alert{margin-top:14px;padding:14px 16px;border-left:3px solid var(--gold);background:#17130b;color:#c9c0b2;font-size:12px;line-height:1.7}
+    .contact-card.featured{border-color:#8c6b16;background:linear-gradient(145deg,#211a09,#11100e)}
+    .contact-card.featured strong{color:var(--gold)}
+    .about .btn{border-color:#8c6b16}
+    @media(max-width:700px){.care-grid{grid-template-columns:1fr}.mark{min-height:300px;background-position:center 42%}}
+\n    @media(max-width:700px){
+      .nav{height:68px}.brand{font-size:16px}nav{gap:13px;font-size:11px}nav a:nth-child(2){display:none}
+      .hero{min-height:640px}.hero-art{right:-12%;width:65%;opacity:.18}
+      .hero-content{padding:130px 0 75px}.section{padding:68px 0}
+      .gallery,.about-grid,.contact-grid{grid-template-columns:1fr}
+      .shot img{height:420px}.mark{padding:38px 10px}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio">LEANDRO <span>TATTOO</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#trabalhos">Trabalhos</a><a href="#cuidados">Cuidados</a><a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-art" aria-hidden="true"></div>
+    <div class="wrap hero-content">
+      <div class="eyebrow">Estúdio de tatuagem • Jaú / SP</div>
+      <h1>MARQUE<br>SUA <em>HISTÓRIA.</em></h1>
+      <p>Arte na pele, atitude em cada traço. Conheça os trabalhos de Leandro Tattoo, tire suas dúvidas e agende sua próxima tatuagem em Jaú.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://wa.me/5514991878040?text=Ol%C3%A1%2C%20Leandro!%20Quero%20conversar%20sobre%20uma%20tatuagem." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+        <a class="btn" href="#trabalhos">Ver trabalhos</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="trabalhos">
+    <div class="section-head">
+      <div class="eyebrow">Portfólio</div>
+      <h2>Arte que fica.</h2>
+      <p>Alguns trabalhos de Leandro Tattoo. Para consultar ideias, disponibilidade e orçamento, fale diretamente pelo WhatsApp.</p>
+    </div>
+    <div class="gallery">
+      <figure class="shot">
+        <img src="assets/tattoo-antebraco.jpg" alt="Tatuagem artística em preto e cinza com retrato no antebraço" loading="lazy">
+        <figcaption class="shot-label">Trabalho autoral</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/tattoo-peitoral.jpg" alt="Tatuagem grande em preto e cinza no peitoral" loading="lazy">
+        <figcaption class="shot-label">Trabalho autoral</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section about" id="sobre">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow">Leandro Tattoo</div>
+        <h2>Personalidade em cada detalhe.</h2>
+        <p>Uma tattoo é mais do que desenho: é expressão, memória e identidade. Você conta sua ideia, recebe orientação antes de tatuar e tem suporte com os cuidados depois da sessão.</p>
+        <a class="btn" href="https://www.instagram.com/leandrotattoonvb/" target="_blank" rel="noopener">Instagram @leandrotattoonvb</a>
+      </div>
+      <div class="mark" aria-hidden="true">LT</div>
+    </div>
+  </section>
+
+  <section class="section care" id="cuidados">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Acompanhamento completo</div>
+        <h2>Do primeiro contato à cicatrização.</h2>
+        <p>Atendimento pré e pós-tatuagem para você chegar preparado e cuidar bem da sua arte.</p>
+      </div>
+      <div class="care-grid">
+        <article class="care-card">
+          <h3>Cuidados pré-tattoo</h3>
+          <ul>
+            <li><strong>Hidrate a pele:</strong> comece pelo menos 3 dias antes, usando um hidratante adequado e seguindo a orientação do estúdio.</li>
+            <li><strong>Evite bebidas alcoólicas:</strong> não consuma no dia anterior à tatuagem.</li>
+            <li><strong>Prepare o local:</strong> combine previamente com o tatuador se e como a região deve ser raspada; evite lâminas se houver irritação ou cortes.</li>
+            <li><strong>Descanse e se alimente:</strong> durma bem na véspera e vá ao estúdio alimentado e hidratado.</li>
+          </ul>
+        </article>
+        <article class="care-card">
+          <h3>Cuidados pós-tattoo</h3>
+          <ul>
+            <li><strong>Higienize com cuidado:</strong> lave conforme a orientação do tatuador, usando água corrente e sabonete suave/neutro; seque sem esfregar.</li>
+            <li><strong>Não abafe a pele:</strong> não use plástico-filme por conta própria. Siga a orientação específica sobre curativo e proteção.</li>
+            <li><strong>Mantenha a pele hidratada:</strong> use somente produto adequado e indicado para a sua tatuagem, em camada fina.</li>
+            <li><strong>Evite água muito quente:</strong> prefira banho morno e não esfregue a região tatuada.</li>
+            <li><strong>Não use pomadas por conta própria:</strong> aplique medicamentos ou pomadas somente se houver orientação profissional.</li>
+            <li><strong>Evite sol direto:</strong> proteja a tatuagem durante a cicatrização; não aplique protetor solar sobre a pele ainda aberta.</li>
+            <li><strong>Evite piscina e imersão:</strong> aguarde a cicatrização completa antes de entrar em piscina, mar ou banheira.</li>
+            <li><strong>Evite contato com animais:</strong> mantenha pelos, patas e saliva longe da tatuagem enquanto ela cicatriza.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="care-note">Estas orientações organizam os cuidados indicados pelo estúdio. A necessidade de produtos, curativos e a rotina de limpeza pode variar conforme a pele e a tatuagem; confirme os detalhes com Leandro antes e depois da sessão.</p>
+      <div class="care-alert"><strong>Atenção:</strong> se houver vermelhidão que se espalha, dor ou inchaço piorando, pus, febre ou mal-estar, procure avaliação de um profissional de saúde.</div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="contato">
+    <div class="section-head">
+      <div class="eyebrow">Contato e localização</div>
+      <h2>Vamos tirar sua ideia do papel?</h2>
+      <p>Entre em contato para conversar sobre seu projeto e combinar um atendimento.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <small>WhatsApp</small>
+        <strong>(14) 99187-8040</strong>
+        <p>Atendimento e agendamento</p>
+      </div>
+      <div class="contact-card">
+        <small>Instagram</small>
+        <strong>@leandrotattoonvb</strong>
+        <p>Veja mais trabalhos e novidades</p>
+      </div>
+      <div class="contact-card">
+        <small>Endereço</small>
+        <strong>Rua Arthur Comunian, 442</strong>
+        <p>Cilas Bauab — Jaú, SP</p>
+      </div>
+      <div class="contact-card featured">
+        <small>Facilidade no pagamento</small>
+        <strong>Até 3x no cartão</strong>
+        <p>Consulte as condições no agendamento.</p>
+      </div>
+    </div>
+    <div class="contact-cta">
+      <a class="btn primary" href="https://wa.me/5514991878040?text=Ol%C3%A1%2C%20Leandro!%20Quero%20agendar%20uma%20tatuagem." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn" href="https://www.instagram.com/leandrotattoonvb/" target="_blank" rel="noopener">Abrir Instagram</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> Leandro Tattoo. Todos os direitos reservados.</span>
+    <span>Jaú — SP • @leandrotattoonvb</span>
+  </div>
+</footer>
+<a class="float" href="https://wa.me/5514991878040?text=Ol%C3%A1%2C%20Leandro!" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">WHATSAPP ↗</a>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

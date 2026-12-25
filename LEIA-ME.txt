@@ -1,0 +1,13 @@
+LEANDRO TATTOO — SITE
+
+Como publicar no GitHub Pages:
+1. Crie um repositório público chamado leandrotattoo (ou outro nome).
+2. Envie todos os arquivos e pastas deste pacote, mantendo a pasta assets.
+3. No GitHub, abra Settings > Pages.
+4. Em Build and deployment, escolha Deploy from a branch.
+5. Selecione a branch main e a pasta /(root), depois salve.
+6. Aguarde a publicação. O GitHub mostrará o endereço público nessa mesma tela.
+
+O site inclui portfólio, caveira militar, contato, Instagram, WhatsApp, parcelamento em até 3x e orientações pré e pós-tatuagem.
+
+Observação: as orientações de cuidados são informativas. Confirme produtos, curativos e instruções individuais com o tatuador e, quando necessário, com um profissional de saúde.
